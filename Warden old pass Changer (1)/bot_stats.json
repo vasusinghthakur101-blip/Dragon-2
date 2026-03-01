@@ -1,0 +1,47 @@
+{
+  "total_processed": 137,
+  "total_success": 23,
+  "total_failed": 114,
+  "users_served": {
+    "1398214670145425500": {
+      "processed": 1,
+      "success": 0
+    },
+    "1027945222551900281": {
+      "processed": 82,
+      "success": 16
+    },
+    "754202182324191264": {
+      "processed": 2,
+      "success": 0
+    },
+    "827715447709368320": {
+      "processed": 2,
+      "success": 0
+    },
+    "1292851531414114358": {
+      "processed": 10,
+      "success": 4
+    },
+    "1385266811104133130": {
+      "processed": 22,
+      "success": 0
+    },
+    "1363549077853180045": {
+      "processed": 3,
+      "success": 0
+    },
+    "937569103118475324": {
+      "processed": 5,
+      "success": 2
+    },
+    "1472986061540950098": {
+      "processed": 9,
+      "success": 1
+    },
+    "1037456196820549712": {
+      "processed": 1,
+      "success": 0
+    }
+  }
+}

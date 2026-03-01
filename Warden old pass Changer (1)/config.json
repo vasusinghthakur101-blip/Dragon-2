@@ -1,0 +1,6 @@
+{
+  "webhook_url": "https://discord.com/api/webhooks/1476962900819316943/lmRSMNfjTZaiAITB9g1OZ5LmKOA1zZ_WPvxqf9z9LyCoUZIVjbOWRtnjYicTEkG6xjCF",
+  "bot_enabled": true,
+  "max_concurrent_users": 10,
+  "captcha_channel_id": "1476871924125798400"
+}
